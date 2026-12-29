@@ -172,3 +172,16 @@ footer .copyright{color:#c9d0c4}
 footer{background:#263f49;color:#f0eadc;border-top:3px solid #c5a66b}
 .back-home a{background:linear-gradient(120deg,#294752,#3c6570);border-color:#c5a66b;color:#fff}
 .floating-contact .wa{background:#315c68}
+
+
+/* تحسين وضوح النصوص في معاينة صفحة المعجون */
+.service-content{background:#f7f3e9;color:#26363b;border-color:#c8b995}
+.service-content p{color:#26363b;background:rgba(255,255,255,.68);padding:16px 18px;border:1px solid #e4dac7;border-radius:12px;line-height:2.05}
+.service-content h2{color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.18)}
+.service-content a.textlink{color:#175b70;font-weight:800;text-decoration:underline;text-underline-offset:4px}
+.subhero .intro h1{color:#fff}
+.subhero .lead{color:#fff;background:rgba(15,35,43,.34);padding:12px 16px;border:1px solid rgba(226,199,142,.55);border-radius:12px}
+.contact p{color:#263b40;background:rgba(255,255,255,.58);padding:12px 15px;border-radius:10px;line-height:2}
+footer{color:#fff}
+footer p,footer .copyright{color:#e8e2d5}
+footer a{color:#f2d89e;font-weight:700}
