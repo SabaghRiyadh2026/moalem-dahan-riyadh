@@ -102,3 +102,31 @@ footer{border-top:3px solid #c9a34c}.floating-contact{bottom:18px;left:18px}.flo
 .back-home{text-align:center;margin:28px auto 34px;padding:0 15px}
 .back-home a{display:inline-block;padding:12px 28px;border:1px solid #c9a34c;border-radius:999px;background:linear-gradient(120deg,#101b35,#263d5d);color:#e4bd64;font-weight:700;box-shadow:0 8px 20px rgba(16,27,53,.14);transition:transform .2s,box-shadow .2s}
 .back-home a:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(16,27,53,.2)}
+
+
+/* لوحة معاينة المعجون: عاجي + أخضر مريمي + ذهبي هادئ */
+body{background:#f4f0e7;color:#45483f}
+.subhero{background:linear-gradient(125deg,#dfe8dc 0%,#edf0e5 52%,#e8dcc5 100%);color:#35483d;border-bottom:4px solid #c5a66b}
+.subhero .brand,.subhero .intro h1{color:#344b3e;text-shadow:none}
+.subhero .phone{border-color:#b89a61;color:#465b4a;background:rgba(255,255,255,.55)}
+.subhero .service-nav a{color:#536b56;background:rgba(255,255,255,.48);border-color:#c5b58f}
+.subhero .service-nav a:hover{background:#71866e;color:#fff}
+.subhero .lead{color:#58685a}
+.subhero .eyebrow{color:#987b43}
+.subhero .primary{background:linear-gradient(135deg,#d8bd7d,#b99653);color:#fff}
+.subhero .whatsapp{background:#71866e;color:#fff;border:0}
+.service-content,.contact{background:linear-gradient(145deg,#fffdf8,#f0eadc);border:1px solid #ded1b5;box-shadow:0 12px 30px rgba(89,82,59,.08)}
+.service-content h2,.gallery h2,.related-links h2,.contact h2{background:linear-gradient(110deg,#71866e,#87977a 68%,#b49a66);border-right-color:#c9aa6c;color:#fff;box-shadow:0 7px 18px rgba(76,93,70,.13)}
+.service-content h2:after,.gallery h2:after{background:#f0d99e}
+.service-content p{color:#50564b}
+.contact{background:linear-gradient(125deg,#e7eee2,#f8f2e5);color:#405244}
+.contact h2{color:#fff}
+.contact p{color:#536454}
+.contact .primary{background:linear-gradient(135deg,#d8bd7d,#b99653);color:#fff}
+.contact .whatsapp{background:#71866e;color:#fff}
+footer{background:#e2e8dc;color:#465849;border-top:3px solid #c5a66b}
+footer a{color:#8b6d36}
+footer .copyright{color:#687769}
+.back-home a{background:linear-gradient(120deg,#71866e,#8c9a7d);border-color:#c5a66b;color:#fff}
+.floating-contact .call{background:#b18e50}
+.floating-contact .wa{background:#71866e}
