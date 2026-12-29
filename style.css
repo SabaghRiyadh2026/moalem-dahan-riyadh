@@ -68,3 +68,25 @@ footer{border-top:3px solid #c9a34c}.floating-contact{bottom:18px;left:18px}.flo
 .button{cursor:pointer;transition:transform .2s,box-shadow .2s}
 .button:hover{transform:translateY(-2px);box-shadow:0 8px 18px #0003}
 @media(max-width:600px){.service-nav{gap:5px}.service-nav a{font-size:12px;padding:6px 9px}.service-links{grid-template-columns:1fr}.actions .button,.contact-actions .button{flex:1}}
+
+/* بطاقات خدمات الدهان المربعة الفاخرة */
+.paint-service-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin:30px auto 42px;max-width:1120px}
+.paint-card{display:flex;flex-direction:column;overflow:hidden;text-decoration:none!important;border-radius:22px;border:1px solid #d5bd85;background:#fff;box-shadow:0 12px 30px rgba(16,27,53,.13);transition:transform .25s,box-shadow .25s;min-width:0}
+.paint-card:hover{transform:translateY(-6px);box-shadow:0 20px 38px rgba(16,27,53,.2)}
+.paint-card-image{display:block;aspect-ratio:1/1;overflow:hidden;position:relative;background:#e8e2d5}
+.paint-card-image:after{content:"";position:absolute;inset:48% 0 0;background:linear-gradient(180deg,transparent,rgba(8,18,35,.18))}
+.paint-card-image img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.paint-card:hover .paint-card-image img{transform:scale(1.055)}
+.paint-card-copy{display:flex;flex-direction:column;gap:9px;padding:17px 18px 19px;min-height:155px}
+.paint-card-copy strong{font-size:19px;line-height:1.5;color:#14243d}
+.paint-card-copy span{font-size:14px;line-height:1.9;color:#4f5b6d}
+.paint-card-copy em{font-style:normal;font-weight:700;font-size:13px;margin-top:auto;padding-top:7px}
+.paint-card.gold .paint-card-copy{background:linear-gradient(145deg,#fffaf0,#f1dfb8);border-top:4px solid #c9a34c}.paint-card.gold em{color:#8b6722}
+.paint-card.blue .paint-card-copy{background:linear-gradient(145deg,#f3f7fc,#dbe6f3);border-top:4px solid #52769d}.paint-card.blue em{color:#31577e}
+.paint-card.teal .paint-card-copy{background:linear-gradient(145deg,#f0faf8,#cfe9e3);border-top:4px solid #388c83}.paint-card.teal em{color:#226d66}
+.paint-card.copper .paint-card-copy{background:linear-gradient(145deg,#fff6f0,#eed6c6);border-top:4px solid #b8754e}.paint-card.copper em{color:#935632}
+.paint-card.slate .paint-card-copy{background:linear-gradient(145deg,#f5f6f8,#dce1e8);border-top:4px solid #69788c}.paint-card.slate em{color:#46566b}
+.paint-card.olive .paint-card-copy{background:linear-gradient(145deg,#f7f8ee,#e2e8c9);border-top:4px solid #8b9652}.paint-card.olive em{color:#626d2f}
+.paint-card.plum .paint-card-copy{background:linear-gradient(145deg,#faf5fa,#e8d9e8);border-top:4px solid #927095}.paint-card.plum em{color:#765579}
+@media(max-width:850px){.paint-service-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}}
+@media(max-width:520px){.paint-service-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.paint-card{border-radius:16px}.paint-card-copy{padding:12px;min-height:154px;gap:7px}.paint-card-copy strong{font-size:15px}.paint-card-copy span{font-size:12px;line-height:1.7}.paint-card-copy em{font-size:11px}}
