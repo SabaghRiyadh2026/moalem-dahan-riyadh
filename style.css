@@ -90,3 +90,10 @@ footer{border-top:3px solid #c9a34c}.floating-contact{bottom:18px;left:18px}.flo
 .paint-card.plum .paint-card-copy{background:linear-gradient(145deg,#faf5fa,#e8d9e8);border-top:4px solid #927095}.paint-card.plum em{color:#765579}
 @media(max-width:850px){.paint-service-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}}
 @media(max-width:520px){.paint-service-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.paint-card{border-radius:16px}.paint-card-copy{padding:12px;min-height:154px;gap:7px}.paint-card-copy strong{font-size:15px}.paint-card-copy span{font-size:12px;line-height:1.7}.paint-card-copy em{font-size:11px}}
+
+/* عناوين فاخرة داخل صفحات الخدمات */
+.service-content h2,.gallery h2,.related-links h2,.contact h2{position:relative;padding:15px 20px;margin:26px 0 17px;border-radius:13px 4px 13px 4px;color:#fff;background:linear-gradient(110deg,#101b35 0%,#203653 65%,#8d713b 100%);border-right:5px solid #e4bd64;box-shadow:0 8px 20px rgba(16,27,53,.14);line-height:1.55}
+.service-content h2:after,.gallery h2:after{content:"";position:absolute;bottom:0;right:20px;width:62px;height:2px;background:#e4bd64}
+.service-content p{line-height:2.05;margin:0 0 16px}
+.service-content ul{line-height:2.1;padding-right:24px}
+@media(max-width:600px){.service-content h2,.gallery h2,.related-links h2,.contact h2{font-size:19px;padding:12px 14px;margin:22px 0 14px}.service-content p{line-height:1.95}}
